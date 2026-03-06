@@ -1,0 +1,8 @@
+<?php
+
+return [
+    'base_url' => null,
+    'storage_path' => __DIR__ . '/storage/text-rotator.sqlite',
+    'cleanup_key' => 'change-this-cleanup-key',
+    'inactivity_days' => 30,
+];

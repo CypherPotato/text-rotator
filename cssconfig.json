@@ -1,0 +1,18 @@
+{
+    "theme": {
+        "background": "#f2ece2",
+        "paper": "#fffaf0",
+        "accent": "#127475",
+        "accentWarm": "#db8c44",
+        "danger": "#8c2f39"
+    },
+    "fonts": {
+        "display": "Fraunces",
+        "body": "Manrope"
+    },
+    "radius": {
+        "large": "28px",
+        "medium": "18px",
+        "small": "12px"
+    }
+}
